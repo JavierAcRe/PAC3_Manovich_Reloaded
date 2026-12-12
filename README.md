@@ -5,7 +5,7 @@ Fecha: 18/12/202
 
 
 
-![Fotograma Videoclip](https://drive.google.com/file/d/11Pc0J7SYT7R2yKQ3BqOrwLy7XY0j-7ms/view?usp=drive_link)
+![Fotograma Videoclip](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)
 
 
 # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
