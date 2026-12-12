@@ -37,6 +37,9 @@ La peça combina diferents tècniques de creació visual:
 
 El més interessant és com aquests recursos s’integren en una composició amb un llenguatge propi. Els retalls, les imatges fotogràfiques i les intervencions pictòriques es transformen en un collage en moviment. Les textures aporten una aparença artesanal, mentre que el muntatge articula els canvis visuals en relació amb la música. Així, la peça relaciona l’estil creatiu de **[Dedo Ciego](https://www.dedociego.com/)** amb la identitat musical del grup.
 
+![Procés realització]()
+
+
 ## **3. Anàlisi segons Manovich**
 
 *Manovich* diferencia la hibridació de la simple convivència de mitjans: les tècniques i propietats de mitjans diferents poden combinar-se mitjançant el programari i generar noves formes expressives. El concepte de _remesclabilitat profunda_ permet explicar aquesta combinació de procediments, més enllà de la reutilització de continguts.
