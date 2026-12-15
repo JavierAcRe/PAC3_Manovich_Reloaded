@@ -6,7 +6,7 @@ Fecha: 18/12/202
 
 
 
-# La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
+[CAS 1] # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
 
 
 ![Fotograma Videoclip](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)
@@ -63,31 +63,40 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 
 
 
-# "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
-
-
+[CAS 2] # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
 
 ## 1. Introducció
 
-Tagtool és una ferramenta de dibuix i animació en directe desenvolupada per OMAi, col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal realitzada amb una estructura de fusta amb alguns  controls de videjocs, per a ser utilitzada en una producció teatral, posteriorment es va adaptar a l’iPad el 2012.
+«[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal realitzada amb una estructura de fusta amb alguns  controls de videjocs, per a ser utilitzada en una producció teatral, posteriorment es va adaptar a l’iPad el 2012.
 
 ## **2. Descripció del projecte**
 
 Tagtool permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
-Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat els treballs de VJ Suave i Rimiyoho perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
+
+Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat els treballs de [VJ Suave](https://vjsuave.com/), [Omai](https://www.omai.at/about) i [Rimiyoho](https://www.rimiyoho.com/) perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
 
 ## **3. Anàlisi segons Manovich**
 
 Segons Manovich (2013), la hibridació implica que les tècniques de diferents mitjans es combinen i generen noves formes expressives. En Tagtool, situe aquesta transformació en el dibuix, que conserva qualitats de la il·lustració, però incorpora duració, moviment i manipulació en directe. Alhora, l’animació adopta la immediatesa del gest i la improvisació d’una interpretació escènica.
+
 El programari integra aquestes operacions en un mateix entorn. L’artista pot construir i modificar imatges mentre actua, alterant la separació habitual entre producció i exhibició.
-En aquest sentit, l’iPad actuaria com a metamitjà, de manera semblant a un ordinador, gràcies al programari que permet reunir i ampliar tècniques de diferents mitjans. Aquesta capacitat correspon al conjunt format pel dispositiu i les seues eines de creació, més enllà de la pantalla tàctil.
+
+En aquest sentit, l’**iPad** actuaria com a metamitjà, de manera semblant a un ordinador, gràcies al programari que permet reunir i ampliar tècniques de diferents mitjans. Aquesta capacitat correspon al conjunt format pel dispositiu i les seues eines de creació, més enllà de la pantalla tàctil.
+
 També hi identifique la remesclabilitat profunda descrita per Manovich: es combinen procediments del dibuix, l’animació, la composició i la performance. La projecció incorpora, a més, les superfícies arquitectòniques a l’experiència visual. 
+
 La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
 
 ## **4. Reflexió personal i conclusió**
 
-L’origen artesanal de Tagtool em permet establir una connexió amb la filosofia punk del DIY que vaig estudiar en la PAC2, especialment per la iniciativa de construir eines i llenguatges propis amb els recursos disponibles 
+L’origen artesanal de **Tagtool** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis amb els recursos disponibles 
 
 Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
+
+
+
+
+
+
 
