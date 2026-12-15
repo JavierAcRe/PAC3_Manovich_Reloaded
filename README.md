@@ -5,8 +5,7 @@ Fecha: 18/12/202
 
 
 
-
-(CAS 1) 
+# (CAS 1) 
 # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
 
 
