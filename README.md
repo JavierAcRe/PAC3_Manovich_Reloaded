@@ -66,17 +66,24 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
-![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)
+![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)
 
 ## 1. Introducció
 
 «[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal realitzada amb una estructura de fusta amb alguns  controls de videjocs, per a ser utilitzada en una producció teatral, posteriorment es va adaptar a l’iPad el 2012.
 
+![Primers prototips de TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fd61f6807add13c6c213_DIY-Tagtool-Hardware-6-1-1030x531.jpg)
+
+
 ## **2. Descripció del projecte**
 
 Tagtool permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
-Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat els treballs de [VJ Suave](https://vjsuave.com/), [Omai](https://www.omai.at/about) i [Rimiyoho](https://www.rimiyoho.com/) perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
+Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat alguns treballs d'[Omai](https://www.omai.at/about) perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
+
+
+![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
+
 
 ## **3. Anàlisi segons Manovich**
 
@@ -89,6 +96,8 @@ En aquest sentit, l’**iPad** actuaria com a metamitjà, de manera semblant a u
 També hi identifique la remesclabilitat profunda descrita per Manovich: es combinen procediments del dibuix, l’animació, la composició i la performance. La projecció incorpora, a més, les superfícies arquitectòniques a l’experiència visual. 
 
 La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
+
+![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
 
 ## **4. Reflexió personal i conclusió**
 
