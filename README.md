@@ -64,7 +64,7 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 
 
 
-(CAS 2) 
+# (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
 
