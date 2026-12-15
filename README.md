@@ -61,11 +61,12 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 
 
 
-![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)
+
 
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
+![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)
 
 ## 1. Introducció
 
