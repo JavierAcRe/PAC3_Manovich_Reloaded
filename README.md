@@ -1,7 +1,7 @@
 # PAC3_Manovich_Reloaded
 
-Autor: Javier A. R.
-Fecha: 18/12/202
+Autor: Javier Acamer Rel
+Data: 18/12/202
 
 
 
