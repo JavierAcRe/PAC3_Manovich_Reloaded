@@ -6,7 +6,8 @@ Fecha: 18/12/202
 
 
 
-[CAS 1] # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
+(CAS 1) 
+# La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
 
 
 ![Fotograma Videoclip](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)
@@ -63,7 +64,8 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 
 
 
-[CAS 2] # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
+(CAS 2) 
+# "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
 
 ## 1. Introducció
