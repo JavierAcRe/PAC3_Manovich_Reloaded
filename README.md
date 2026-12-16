@@ -41,6 +41,7 @@ El més interessant és com aquests recursos s’integren en una composició amb
 
 
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
+
 _Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego_
 
 
@@ -68,6 +69,7 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
+Vídeo: Tagtool Convention 2019
 [![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)]
 _Imatge d’un iPad utilizant Tagtool. Font:Omai_
 
@@ -121,7 +123,7 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 **Nota sobre l'ús d'eines d'IA:**  
 En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
 **Llicència:**
-[Creative Commons Reconeixement](CC BY 4.0)(https://creativecommons.org/licenses/by/4.0/deed.es)
+[Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 
 
