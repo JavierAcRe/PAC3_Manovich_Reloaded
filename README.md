@@ -1,8 +1,12 @@
 # PAC3_Manovich_Reloaded
 
 Autor: Javier Acamer Rel
-Data: 18/12/202
 
+Assignatura: Cultura digital
+
+Grau: Grau en Multimèdia
+
+Data: 18/12/2026
 
 
 # (CAS 1) 
