@@ -10,7 +10,7 @@
 # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
 
 
-![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
+[![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
 
 
 ## 1. Introducció
