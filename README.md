@@ -42,7 +42,7 @@ El més interessant és com aquests recursos s’integren en una composició amb
 
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
 
-_Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego_
+_Imatges del procés analògic i digital de “Bigger Splash” realitzat per Dedo Ciego_
 
 
 
@@ -84,9 +84,9 @@ _Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 Tagtool permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
-Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat algunes imatges dels treballs d’[Omai](https://www.omai.at/about) que permeten veure i analitzar com el gest de dibuixar es transforma en una performance audiovisual que relaciona imatge, música i espai.
+Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat algunes imatges dels treballs d’[OMAi](https://www.omai.at/about) que permeten veure i analitzar com el gest de dibuixar es transforma en una performance audiovisual que relaciona imatge, música i espai.
 
-![Event per Omai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
+![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **3. Anàlisi segons Manovich**
@@ -101,21 +101,21 @@ També hi identifique la remesclabilitat profunda descrita per Manovich: es comb
 
 La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
 
-![Event per Ormai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
+![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **4. Reflexió personal i conclusió**
 
-L’origen artesanal de **Tagtool** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis amb els recursos disponibles 
+L’origen artesanal de **Tagtool** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis amb els recursos disponibles. 
 
 Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
 
 ## **Referències i bibliografia**
-- MANOVICH, Lev. El software toma el mando” (2013) UOC
-- [Lloc web oficial de Arde Bogotá](https://www.ardebogota.com/)
+- Manovich, L. (2013). El software toma el mando. Editorial UOC.
+- [Lloc web oficial d'Arde Bogotá](https://www.ardebogota.com/)
 - [Lloc web oficial de Dedo Ciego](https://www.dedociego.com/)
 - [Instagram oficial de Sabotage Propaganda](https://www.instagram.com/sabotage.propaganda/?hl=es)
-- [Lloc web oficial de Omai](https://www.omai.at/)
+- [Lloc web oficial d'OMAi](https://www.omai.at/)
 
 
 ## **Nota sobre l'ús d'eines d'IA:**  
