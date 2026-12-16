@@ -76,7 +76,7 @@ _Imatge d’un iPad utilizant Tagtool. Font:Omai_
 
 ## 1. Introducció
 
-«[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal realitzada amb una estructura de fusta amb alguns  controls de videjocs, per a ser utilitzada en una producció teatral, posteriorment es va adaptar a l’iPad el 2012.
+«[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal construïda per a una producció teatral, amb una estructura de fusta i alguns controls de videojocs. Posteriorment, es va adaptar a l’iPad el 2012.
 
 ![Primers prototips de TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fd61f6807add13c6c213_DIY-Tagtool-Hardware-6-1-1030x531.jpg)
 _Imatges dels primers prototips de Tagtool. Font:Omai_
