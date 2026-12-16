@@ -41,7 +41,6 @@ El més interessant és com aquests recursos s’integren en una composició amb
 
 
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
-
 _Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego_
 
 
@@ -69,8 +68,7 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
-[![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)](https://www.omai.at/about)
-
+[![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)]
 _Imatge d’un iPad utilizant Tagtool. Font:Omai_
 
 
@@ -79,7 +77,7 @@ _Imatge d’un iPad utilizant Tagtool. Font:Omai_
 «[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal realitzada amb una estructura de fusta amb alguns  controls de videjocs, per a ser utilitzada en una producció teatral, posteriorment es va adaptar a l’iPad el 2012.
 
 ![Primers prototips de TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fd61f6807add13c6c213_DIY-Tagtool-Hardware-6-1-1030x531.jpg)
-
+_Imatges dels primers prototips de Tagtool. Font:Omai_
 
 ## **2. Descripció del projecte**
 
@@ -88,8 +86,8 @@ Tagtool permet dibuixar, animar i projectar imatges en directe, així com compar
 Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat alguns treballs d'[Omai](https://www.omai.at/about) perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
 
 
-![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
-
+![Event per Omai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
+_Imatge d'un event amb Tagtool. Font:Omai_
 
 ## **3. Anàlisi segons Manovich**
 
@@ -103,7 +101,8 @@ També hi identifique la remesclabilitat profunda descrita per Manovich: es comb
 
 La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
 
-![iPad amb TagTppl](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
+![Event per Ormai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
+_Imatge d'un event amb Tagtool. Font:Omai_
 
 ## **4. Reflexió personal i conclusió**
 
@@ -111,8 +110,18 @@ L’origen artesanal de **Tagtool** em permet establir una connexió amb la filo
 
 Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
 
+## **Referències i bibliografia**
+- MANOVICH, Lev. El software toma el mando” (2013) UOC
+- [Lloc web oficial de Arde Bogotá](https://www.ardebogota.com/)
+- [Lloc web oficial de Dedo Ciego](https://www.dedociego.com/)
+- [Instagram oficial de Sabotage Propaganda](https://www.instagram.com/sabotage.propaganda/?hl=es)
+- [Lloc web oficial de Omai](https://www.omai.at/)
 
 
+**Nota sobre l'ús d'eines d'IA:**  
+En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
+**Llicència:**
+[Creative Commons Reconeixement](CC BY 4.0)(https://creativecommons.org/licenses/by/4.0/deed.es)
 
 
 
