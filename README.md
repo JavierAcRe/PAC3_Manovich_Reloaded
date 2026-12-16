@@ -121,9 +121,9 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 
 
 **Nota sobre l'ús d'eines d'IA:**  
-En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
+- En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
 **Llicència:**
-[Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)
+- [Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 
 
