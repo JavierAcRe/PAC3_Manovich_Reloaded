@@ -85,8 +85,7 @@ _Imatges dels primers prototips de Tagtool. Font:Omai_
 
 Tagtool permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
-Per mostrar algunes referències que es poden realitzar amb aquesta ferramenta he seleccionat alguns treballs d'[Omai](https://www.omai.at/about) perquè permeten analitzar com el gest de dibuixar es transforma en una perfomance audiovisual que relaciona imatge, música i espai.
-
+Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat algunes imatges dels treballs d’[Omai](https://www.omai.at/about) que permeten veure i analitzar com el gest de dibuixar es transforma en una performance audiovisual que relaciona imatge, música i espai.
 
 ![Event per Omai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
 _Imatge d'un event amb Tagtool. Font:Omai_
