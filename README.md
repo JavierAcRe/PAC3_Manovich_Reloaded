@@ -69,7 +69,7 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
-Vídeo: Tagtool Convention 2019
+Vídeo de contextualització: Tagtool Convention 2019.
 [![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)
 _Imatge d’un iPad utilitzant Tagtool. Font: OMAi._
 
@@ -84,7 +84,13 @@ _Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 Tagtool permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
-Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat algunes imatges dels treballs d’[OMAi](https://www.omai.at/about) que permeten veure i analitzar com el gest de dibuixar es transforma en una performance audiovisual que relaciona imatge, música i espai.
+Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat la performance «Allez Hop», és una obra de música i de teatre per a xiquets d’entre 3 i 5 anys, presentada al Konzerthaus de Viena. El col·lectiu OMAi crea l’escenografia interactiva i digital.
+
+Aquesta combinació em permet analitzar la creació visual com una interpretació escènica compartida amb el moviment corporal, la narració i la música. M’interessa especialment com el dibuix animat pot formar part d’una actuació que es desenvolupa davant del públic infantil i l’introdueix en un univers ple d’històries i aventures centrades en el protagonista, Allez Hop.
+
+El treball d’OMAi consisteix a crear l’escenografia de cada escena mitjançant projeccions interactives, pintant els escenaris en directe durant la representació amb Tagtool i en col·laboració amb els actors i els músics.
+
+
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
@@ -99,7 +105,9 @@ En aquest sentit, l’**iPad** actuaria com a metamitjà, de manera semblant a u
 
 També hi identifique la remesclabilitat profunda descrita per Manovich: es combinen procediments del dibuix, l’animació, la composició i la performance. La projecció incorpora, a més, les superfícies arquitectòniques a l’experiència visual. 
 
-La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
+En «Allez Hop», em permet preguntar-me com la manipulació de les imatges participa en la interpretació i la música conjuntament. La hibridació es fa significativa quan les decisions visuals, musicals i actorals es condicionen mútuament i transformen el desenvolupament de la obra infantil. 
+
+Les decisions de l’artista gràfic a través de Tagtool converteix la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
