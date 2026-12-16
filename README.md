@@ -70,16 +70,15 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
 Vídeo: Tagtool Convention 2019
-[![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)]
-_Imatge d’un iPad utilizant Tagtool. Font:Omai_
-
+[![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)
+_Imatge d’un iPad utilitzant Tagtool. Font: OMAi._
 
 ## 1. Introducció
 
 «[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal construïda per a una producció teatral, amb una estructura de fusta i alguns controls de videojocs. Posteriorment, es va adaptar a l’iPad el 2012.
 
 ![Primers prototips de TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fd61f6807add13c6c213_DIY-Tagtool-Hardware-6-1-1030x531.jpg)
-_Imatges dels primers prototips de Tagtool. Font:Omai_
+_Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 ## **2. Descripció del projecte**
 
@@ -88,7 +87,7 @@ Tagtool permet dibuixar, animar i projectar imatges en directe, així com compar
 Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat algunes imatges dels treballs d’[Omai](https://www.omai.at/about) que permeten veure i analitzar com el gest de dibuixar es transforma en una performance audiovisual que relaciona imatge, música i espai.
 
 ![Event per Omai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bdbde9684a70ab27c_3N0A8761-p-2000.jpg)
-_Imatge d'un event amb Tagtool. Font:Omai_
+_Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **3. Anàlisi segons Manovich**
 
@@ -103,7 +102,7 @@ També hi identifique la remesclabilitat profunda descrita per Manovich: es comb
 La música participa en aquesta relació mitjançant les decisions de l’artista gràfic, que escolta i improvisa; no cal pressuposar una resposta automàtica del programa al so. Interprete que aquesta combinació converteix la imatge en un esdeveniment situat, condicionat pel temps, l’espai i la presència d’altres intèrprets i espectadors.
 
 ![Event per Ormai](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
-_Imatge d'un event amb Tagtool. Font:Omai_
+_Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **4. Reflexió personal i conclusió**
 
@@ -120,10 +119,10 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 
 
 ## **Nota sobre l'ús d'eines d'IA:**  
-- En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
+- En aquest treball he utilitzat ChatGPT (OpenAI, 2026) com a suport per desenvolupar l’estructura dels textos, formular propostes de redacció  i revisar-ne l’ortografia i la claredat.
 
 ## **Llicència:**
-- [Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)
+- [Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es) sobre text original. Les imatges i els vídeos de tercers conserven els drets i les condicions dels seus titulars.
 
 
 
