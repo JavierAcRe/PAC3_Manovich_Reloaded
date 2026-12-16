@@ -11,7 +11,7 @@
 
 
 [![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
-Vídeo a YouTube de “Bigger Splash” al canal oficial d’Arde Bogotá.
+_Vídeo a YouTube de “Bigger Splash” al canal oficial d’Arde Bogotá._
 
 
 ## 1. Introducció
@@ -42,13 +42,13 @@ El més interessant és com aquests recursos s’integren en una composició amb
 
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
 
-Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego.
+_Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego_
 
 
 
 ## **3. Anàlisi segons Manovich**
 
-*Manovich* diferencia la hibridació de la simple convivència de mitjans: les tècniques i propietats de mitjans diferents poden combinar-se mitjançant el programari i generar noves formes expressives. El concepte de _remesclabilitat profunda_ permet explicar aquesta combinació de procediments, més enllà de la reutilització de continguts.
+*Manovich* diferencia la hibridació de la simple convivència de mitjans: les tècniques i propietats de mitjans diferents poden combinar-se mitjançant el programari i generar noves formes expressives. El concepte de remesclabilitat profunda permet explicar aquesta combinació de procediments, més enllà de la reutilització de continguts.
 
 Aplique aquesta perspectiva al videoclip perquè el collage deixa de funcionar exclusivament com una composició estàtica i incorpora duració, moviment i ritme. Alhora, la imatge audiovisual adquireix qualitats pròpies del treball plàstic: fragmentació, superposició i presència de textures. Situe la hibridació en aquesta transformació recíproca dels llenguatges.
 
@@ -69,7 +69,10 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
-![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)
+[![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)](https://www.omai.at/about)
+
+_Imatge d’un iPad utilizant Tagtool. Font:Omai_
+
 
 ## 1. Introducció
 
