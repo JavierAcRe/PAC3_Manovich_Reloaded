@@ -48,7 +48,7 @@ _Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego_
 
 ## **3. Anàlisi segons Manovich**
 
-*Manovich* diferencia la hibridació de la simple convivència de mitjans: les tècniques i propietats de mitjans diferents poden combinar-se mitjançant el programari i generar noves formes expressives. El concepte de remesclabilitat profunda permet explicar aquesta combinació de procediments, més enllà de la reutilització de continguts.
+Manovich (2013) diferencia la hibridació de la simple convivència de mitjans: les tècniques i propietats de mitjans diferents poden combinar-se mitjançant el programari i generar noves formes expressives. El concepte de remesclabilitat profunda permet explicar aquesta combinació de procediments, més enllà de la reutilització de continguts.
 
 Aplique aquesta perspectiva al videoclip perquè el collage deixa de funcionar exclusivament com una composició estàtica i incorpora duració, moviment i ritme. Alhora, la imatge audiovisual adquireix qualitats pròpies del treball plàstic: fragmentació, superposició i presència de textures. Situe la hibridació en aquesta transformació recíproca dels llenguatges.
 
