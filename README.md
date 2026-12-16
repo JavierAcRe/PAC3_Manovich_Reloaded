@@ -41,6 +41,7 @@ El més interessant és com aquests recursos s’integren en una composició amb
 
 
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
+
 Imatges del procés analògic i digital de “Bigger Splash”per Dedo Ciego.
 
 
