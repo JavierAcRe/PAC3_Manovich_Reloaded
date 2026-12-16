@@ -52,7 +52,7 @@ Aplique aquesta perspectiva al videoclip perquè el collage deixa de funcionar e
 
 Aquesta transformació també es pot relacionar amb la transcodificació quan les operacions del programari, com el treball amb capes i paràmetres modificables, reorganitzen la manera de crear i concebre la composició artística.
 
-El programari proporciona un entorn on materials de diverses procedències comparteixen operacions com el canvi d’escala, la superposició, el retall o l’animació. Aquesta lectura connecta amb l’ordinador com a _metamitjà_, capaç de reunir i ampliar tècniques de diferents mitjans. Interprete que la peça construeix una continuïtat entre l’experimentació manual i la composició digital, mantenint recognoscibles les empremtes dels materials.
+El programari proporciona un entorn on materials de diverses procedències comparteixen operacions com el canvi d’escala, la superposició, el retall o l’animació. Aquesta lectura connecta amb l’ordinador com a metamitjà, capaç de reunir i ampliar tècniques de diferents mitjans. Interprete que la peça construeix una continuïtat entre l’experimentació manual i la composició digital, mantenint recognoscibles les empremtes dels materials.
 
 ## **4. Reflexió personal i conclusió**
 
