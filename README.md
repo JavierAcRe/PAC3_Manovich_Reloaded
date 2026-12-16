@@ -11,6 +11,7 @@
 
 
 [![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
+Vídeo a YouTube del canal oficial d’Arde Bogotá.
 
 
 ## 1. Introducció
