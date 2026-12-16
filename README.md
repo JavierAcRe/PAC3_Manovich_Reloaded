@@ -18,7 +18,7 @@ _Vídeo a YouTube de “Bigger Splash” al canal oficial d’Arde Bogotá._
 
 
 
-**«[Bigger Splash](https://www.youtube.com/watch?v=g0-Pb10uBQg)»** és una cançó d’**[Arde Bogotá](https://www.ardebogota.com/)** inclosa en el seu tercer disc, `Manufacturas del Club de la Gente Sola`, publicat el 2 d’octubre de 2026. El videoclip, realitzat per l’estudi **[Dedo Ciego](https://www.dedociego.com/)** amb direcció creativa de **Sabotage Propaganda**, permet estudiar la relació entre experimentació artística i comunicació musical. He seleccionat aquest cas perquè connecta amb el meu interés professional per la producció audiovisual dins de la indústria musical i amb la construcció d’una veu pròpia combinant procediments manuals i digitals.
+**«[Bigger Splash](https://www.youtube.com/watch?v=g0-Pb10uBQg)»** és una cançó d’**[Arde Bogotá](https://www.ardebogota.com/)** inclosa en el seu tercer disc, **Manufacturas del Club de la Gente Sola**, publicat el 2 d’octubre de 2026. El videoclip, realitzat per l’estudi **[Dedo Ciego](https://www.dedociego.com/)** amb direcció creativa de **Sabotage Propaganda**, permet estudiar la relació entre experimentació artística i comunicació musical. He seleccionat aquest cas perquè connecta amb el meu interés professional per la producció audiovisual dins de la indústria musical i amb la construcció d’una veu pròpia combinant procediments manuals i digitals.
 
 
 ## **2. Descripció del projecte**
