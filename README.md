@@ -120,10 +120,10 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 - [Lloc web oficial de Omai](https://www.omai.at/)
 
 
-- **Nota sobre l'ús d'eines d'IA:**  
+## **Nota sobre l'ús d'eines d'IA:**  
 - En aquest treball he utilizat ChatGPT (OpenAI, 2026) per revisar la redacció i ortografia dels textos.
 
-- **Llicència:**
+## **Llicència:**
 - [Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 
