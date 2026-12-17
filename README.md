@@ -87,9 +87,9 @@ _Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat la performance **«[Allez Hop](https://www.omai.at/projects/allez-hop)»**, una obra de música i de teatre per a xiquets d’entre 3 i 5 anys, presentada al Konzerthaus de Viena. El col·lectiu **OMAi** crea l’escenografia interactiva i digital.
 
-Aquesta combinació em permet analitzar la creació visual com una interpretació escènica compartida amb el moviment corporal, la narració i la música. M’interessa especialment com el dibuix animat pot formar part d’una actuació que es desenvolupa davant del públic i l’introdueix en un univers ple d’històries i aventures centrades en el protagonista, Allez Hop.
+Aquesta combinació em permet analitzar la creació visual com una interpretació escènica compartida amb el moviment corporal, la narració i la música. M’interessa especialment com el dibuix animat pot formar part d’una actuació que es desenvolupa davant del públic i l’introdueix en un univers ple d’històries i aventures centrades en el protagonista, **Allez Hop**.
 
-El treball d’OMAi consisteix a crear l’escenografia de cada escena mitjançant projeccions interactives, pintant els escenaris, en directe, durant la representació amb la ferramenta **Tagtool** i en col·laboració amb els actors i els músics.
+El treball d’**OMAi** consisteix a crear l’escenografia de cada escena mitjançant projeccions interactives, pintant els escenaris, en directe, durant la representació amb la ferramenta **Tagtool** i en col·laboració amb els actors i els músics.
 
 
 
@@ -98,7 +98,7 @@ _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **3. Anàlisi segons Manovich**
 
-Segons Manovich (2013), la hibridació implica que les tècniques de diferents mitjans es combinen i generen noves formes expressives. En **«Tagtool»**, situe aquesta transformació en el dibuix, que conserva qualitats de la il·lustració, però incorpora duració, moviment i manipulació en directe. Alhora, l’animació adopta la immediatesa del gest i la improvisació d’una interpretació escènica complementada per la música i la interpretació dels actors.
+Segons **Manovich** (2013), la hibridació implica que les tècniques de diferents mitjans es combinen i generen noves formes expressives. En **«Tagtool»**, situe aquesta transformació en el dibuix, que conserva qualitats de la il·lustració, però incorpora duració, moviment i manipulació en directe. Alhora, l’animació adopta la immediatesa del gest i la improvisació d’una interpretació escènica complementada per la música i la interpretació dels actors.
 
 El programari integra aquestes operacions en un mateix entorn. L’artista gràfic pot construir i modificar imatges mentre actua, alterant la separació habitual entre producció i exhibició.
 
@@ -106,7 +106,7 @@ En aquest sentit, l’**iPad** actuaria com a metamitjà, de manera semblant a u
 
 També hi identifique la remesclabilitat profunda descrita per Manovich on es combinen procediments del dibuix, l’animació, la composició i la performance. La projecció incorpora, a més, les superfícies arquitectòniques a l’experiència visual. 
 
-En «Allez Hop» em permet preguntar-me com la manipulació de les imatges participa en la interpretació i la música conjuntament. La hibridació es fa significativa quan les decisions visuals, musicals i actorals es condicionen mútuament i transformen el desenvolupament de l'obra infantil. 
+**«Allez Hop»** em permet preguntar-me com la manipulació de les imatges participa en la interpretació i la música conjuntament. La hibridació es fa significativa quan les decisions visuals, musicals i actorals es condicionen mútuament i transformen el desenvolupament de l'obra infantil. 
 
 Les decisions de l’artista gràfic a través de **Tagtool** converteixen la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
 
@@ -123,10 +123,12 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 
+
 # Conclusió general
 Els dos casos seleccionats em permeten reflexionar sobre les possibilitats creatives que ofereix la hibridació de mitjans en la cultura visual contemporània. Mentre que en el videoclip **«Bigger Splash»** la hibridació es manifesta a través de la integració de diferents tècniques de creació audiovisual, en **«Tagtool»** aquesta integració va més enllà de la pantalla i es converteix en una experiència artística compartida en temps real.
 
 Des del meu punt de vista, el més interessant dels dos projectes és com la tecnologia permet ampliar les possibilitats expressives dels creadors sense renunciar als procediments artesanals. Fomentant la barreja i l'experimentació entre el món analògic i el digital, un fet que potencia el desenvolupament de nous llenguatges i una identitat pròpia.
+
 
 
 ## **Referències i bibliografia**
@@ -138,7 +140,7 @@ Des del meu punt de vista, el més interessant dels dos projectes és com la tec
 
 
 ## **Nota sobre l'ús d'eines d'IA:**  
-- En aquest treball he utilitzat ChatGPT (OpenAI, 2026) com a suport per desenvolupar l’estructura dels textos, formular propostes de redacció  i revisar-ne l’ortografia i la claredat.
+- En aquest treball he utilitzat **ChatGPT** (OpenAI, 2026) com a suport per desenvolupar l’estructura dels textos, formular propostes de redacció  i revisar-ne l’ortografia i la claredat.
 
 ## **Llicència:**
 - [Creative Commons Reconeixement (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es) sobre text original. Les imatges i els vídeos de tercers conserven els drets i les condicions dels seus titulars.
