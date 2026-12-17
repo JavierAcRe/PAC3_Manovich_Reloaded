@@ -111,7 +111,7 @@ També hi identifique la remesclabilitat profunda descrita per Manovich on es co
 Les decisions de l’artista gràfic a través de **Tagtool** converteixen la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/allehop_ormai.jpg)
-_Imatge de l'obra «Allez Hop». Font: OMAi._
+_Imatge de la representació de l'obra «Allez Hop». Font: OMAi._
 
 ## **4. Reflexió personal**
 
