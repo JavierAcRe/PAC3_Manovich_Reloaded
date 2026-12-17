@@ -115,7 +115,10 @@ _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 L’origen artesanal de **Tagtool** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis únicament amb els recursos disponibles. 
 
-Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació i poder combinar-lo amb altres disciplines per generar una obra única. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió, personal i compartida.
+Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació i poder combinar-lo amb altres disciplines per generar una obra única. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
+
+![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
+_Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **Referències i bibliografia**
 - Manovich, L. (2013). El software toma el mando. Editorial UOC.
@@ -129,7 +132,7 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 - En aquest treball he utilitzat ChatGPT (OpenAI, 2026) com a suport per desenvolupar l’estructura dels textos, formular propostes de redacció  i revisar-ne l’ortografia i la claredat.
 
 ## **Llicència:**
-- [Creative Commons Reconeixement(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es) sobre text original. Les imatges i els vídeos de tercers conserven els drets i les condicions dels seus titulars.
+- [Creative Commons Reconeixement (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es) sobre text original. Les imatges i els vídeos de tercers conserven els drets i les condicions dels seus titulars.
 
 
 
