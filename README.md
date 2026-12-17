@@ -9,7 +9,8 @@
 # (CAS 1) 
 # La hibridació de llenguatges i tècniques en la creació audiovisual contemporània en «Bigger Splash»
 
-Vídeo de contextualització: Videoclip de “Bigger Splash” d’Arde Bogotá
+_Vídeo de contextualització: Videoclip de “Bigger Splash” d’Arde Bogotá_
+
 [![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
 _Fotograma del vídeo “Bigger Splash” de Bogotá._
 
@@ -68,7 +69,8 @@ Com a creador audiovisual, aquesta proposta em fa pensar en la importància d’
 # (CAS 2) 
 # "**Tagtool**": la hibridació entre dibuix digital, animació, música i performance en temps real.
 
-Vídeo de contextualització: Tagtool Convention 2019.
+_Vídeo de contextualització: Tagtool Convention 2019_
+
 [![iPad amb TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fe96aa94a1d99ef00609_OMAi-24.jpg)](https://www.youtube.com/watch?v=AR3ZFPH2nBo)
 _Imatge d’un iPad utilitzant Tagtool. Font: OMAi._
 
