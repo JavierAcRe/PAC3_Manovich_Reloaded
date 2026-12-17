@@ -39,9 +39,9 @@ La peça combina diferents tècniques de creació visual:
 
 El més interessant és com aquests recursos s’integren en una composició amb un llenguatge propi. Els retalls, les imatges fotogràfiques i les intervencions pictòriques es transformen en un collage en moviment. Les textures aporten una aparença artesanal, mentre que el muntatge articula els canvis visuals en relació amb la música. Així, la peça relaciona l’estil creatiu de **[Dedo Ciego](https://www.dedociego.com/)** amb la identitat musical del grup.
 
-
+<p align="center">
 [![Procés realització](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/imatge_practica.jpg)](https://www.dedociego.com/works/arde-bogota)
-
+</p>
 _Imatges del procés analògic i digital de “Bigger Splash” realitzat per Dedo Ciego_
 
 
