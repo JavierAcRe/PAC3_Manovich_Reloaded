@@ -85,7 +85,7 @@ _Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 **«Tagtool»** permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
-Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat la performance «Allez Hop», una obra de música i de teatre per a xiquets d’entre 3 i 5 anys, presentada al Konzerthaus de Viena. El col·lectiu OMAi crea l’escenografia interactiva i digital.
+Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat la performance **«[Allez Hop](https://www.omai.at/projects/allez-hop)»**, una obra de música i de teatre per a xiquets d’entre 3 i 5 anys, presentada al Konzerthaus de Viena. El col·lectiu **OMAi** crea l’escenografia interactiva i digital.
 
 Aquesta combinació em permet analitzar la creació visual com una interpretació escènica compartida amb el moviment corporal, la narració i la música. M’interessa especialment com el dibuix animat pot formar part d’una actuació que es desenvolupa davant del públic i l’introdueix en un univers ple d’històries i aventures centrades en el protagonista, Allez Hop.
 
