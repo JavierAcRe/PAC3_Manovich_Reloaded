@@ -7,14 +7,14 @@
 
 
 # (CAS 1) 
-# La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
+## La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
 
 Vídeo de contextualització: Videoclip de “Bigger Splash” d’Arde Bogotá
 [![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
 _Fotograma del vídeo “Bigger Splash” de Bogotá._
 
 
-## 1. Introducció
+### 1. Introducció
 
 
 
