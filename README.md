@@ -108,8 +108,8 @@ En «Allez Hop» em permet preguntar-me com la manipulació de les imatges parti
 
 Les decisions de l’artista gràfic a través de **Tagtool** converteixen la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
 
-![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
-_Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
+![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/allehop_ormai.jpg)
+_Imatge de l'obra «Allez Hop». Font: OMAi._
 
 ## **4. Reflexió personal i conclusió**
 
