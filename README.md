@@ -123,10 +123,10 @@ Com a creador audiovisual, m’interessa convertir el dibuix en una expressió e
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 
-## Conclusió general
+# Conclusió general
 Els dos casos seleccionats em permeten reflexionar sobre les possibilitats creatives que ofereix la hibridació de mitjans en la cultura visual contemporània. Mentre que en el videoclip **«Bigger Splash»** la hibridació es manifesta a través de la integració de diferents tècniques de creació audiovisual, en **«Tagtool»** aquesta integració va més enllà de la pantalla i es converteix en una experiència artística compartida en temps real.
 
-Des del meu punt de vista, el més interessant dels dos projectes és com la tecnologia permet ampliar les possibilitats expressives dels creadors sense renunciar als procediments artesanals. Fomentant la barreja i experimentació entre el món analògic i digital, un fet que potencia nous llenguatges i una identitat propia.
+Des del meu punt de vista, el més interessant dels dos projectes és com la tecnologia permet ampliar les possibilitats expressives dels creadors sense renunciar als procediments artesanals. Fomentant la barreja i l'experimentació entre el món analògic i el digital, un fet que potencia el desenvolupament de nous llenguatges i una identitat pròpia.
 
 
 ## **Referències i bibliografia**
