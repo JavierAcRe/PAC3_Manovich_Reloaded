@@ -120,7 +120,7 @@ L’origen artesanal de **«Tagtool»** em permet establir una connexió amb la 
 Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació i poder combinar-lo amb altres disciplines per generar una obra única. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
-_Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
+_Imatge d’una projecció amb **Tagtool** sobre la façana d'un edifici a un espai públic. Font: OMAi._
 
 
 
