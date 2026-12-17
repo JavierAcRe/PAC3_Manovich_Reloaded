@@ -7,14 +7,14 @@
 
 
 # (CAS 1) 
-## La hibridació de llenguatges i tècniques en la creació audiovisual contemporània: el cas de «Bigger Splash»
+# La hibridació de llenguatges i tècniques en la creació audiovisual contemporània en «Bigger Splash»
 
 Vídeo de contextualització: Videoclip de “Bigger Splash” d’Arde Bogotá
 [![Fotograma Videoclip Bigger Splash](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/ArdeBogota_BiggerSplash_MASTER-directorsCut_260626_01665.jpg)](https://www.youtube.com/watch?v=g0-Pb10uBQg)
 _Fotograma del vídeo “Bigger Splash” de Bogotá._
 
 
-### 1. Introducció
+## 1. Introducció
 
 
 
@@ -55,7 +55,7 @@ Aquesta transformació també es pot relacionar amb la transcodificació quan le
 
 El programari proporciona un entorn on materials de diverses procedències comparteixen operacions com el canvi d’escala, la superposició, el retall o l’animació. Aquesta lectura connecta amb l’ordinador com a metamitjà, capaç de reunir i ampliar tècniques de diferents mitjans. Interprete que la peça construeix una continuïtat entre l’experimentació manual i la composició digital, mantenint recognoscibles les empremtes dels materials.
 
-## **4. Reflexió personal i conclusió**
+## **4. Reflexió personal**
 
 Considere que aquest videoclip mostra com un encàrrec professional pot donar espai a l’experimentació i a la identitat artística del creador. M’interessa com els recursos digitals permeten transformar procediments manuals conservant-ne i potenciant-ne les qualitats expressives.
 
@@ -81,7 +81,7 @@ _Imatge dels primers prototips de Tagtool. Font: OMAi._
 
 ## **2. Descripció del projecte**
 
-**Tagtool** permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
+**«Tagtool»** permet dibuixar, animar i projectar imatges en directe, així com compartir sessions de creació amb altres artistes. La interfície tàctil facilita modificar les imatges mentre es presenten al públic.
 
 Per mostrar les possibilitats creatives d’aquesta ferramenta, he seleccionat la performance «Allez Hop», una obra de música i de teatre per a xiquets d’entre 3 i 5 anys, presentada al Konzerthaus de Viena. El col·lectiu OMAi crea l’escenografia interactiva i digital.
 
@@ -96,7 +96,7 @@ _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
 
 ## **3. Anàlisi segons Manovich**
 
-Segons Manovich (2013), la hibridació implica que les tècniques de diferents mitjans es combinen i generen noves formes expressives. En **Tagtool**, situe aquesta transformació en el dibuix, que conserva qualitats de la il·lustració, però incorpora duració, moviment i manipulació en directe. Alhora, l’animació adopta la immediatesa del gest i la improvisació d’una interpretació escènica complementada per la música i la interpretació dels actors.
+Segons Manovich (2013), la hibridació implica que les tècniques de diferents mitjans es combinen i generen noves formes expressives. En **«Tagtool»**, situe aquesta transformació en el dibuix, que conserva qualitats de la il·lustració, però incorpora duració, moviment i manipulació en directe. Alhora, l’animació adopta la immediatesa del gest i la improvisació d’una interpretació escènica complementada per la música i la interpretació dels actors.
 
 El programari integra aquestes operacions en un mateix entorn. L’artista gràfic pot construir i modificar imatges mentre actua, alterant la separació habitual entre producció i exhibició.
 
@@ -111,14 +111,20 @@ Les decisions de l’artista gràfic a través de **Tagtool** converteixen la im
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/allehop_ormai.jpg)
 _Imatge de l'obra «Allez Hop». Font: OMAi._
 
-## **4. Reflexió personal i conclusió**
+## **4. Reflexió personal**
 
-L’origen artesanal de **Tagtool** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis únicament amb els recursos disponibles. 
+L’origen artesanal de **«Tagtool»** em permet establir una connexió amb la filosofia punk del **DIY** que vaig estudiar en la **PAC2**, especialment per la iniciativa de construir eines i llenguatges propis únicament amb els recursos disponibles. 
 
 Com a creador audiovisual, m’interessa convertir el dibuix en una expressió escènica oberta a la improvisació i poder combinar-lo amb altres disciplines per generar una obra única. Aquestes pràctiques amplien la cultura visual més enllà de la pantalla, encara que depenen dels equips i de les condicions de projecció. El seu valor està en posar la tecnologia al servei d’una expressió personal i compartida.
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
+
+
+## Conclusió general
+Els dos casos seleccionats em permeten reflexionar sobre les possibilitats creatives que ofereix la hibridació de mitjans en la cultura visual contemporània. Mentre que en el videoclip **«Bigger Splash»** la hibridació es manifesta a través de la integració de diferents tècniques de creació audiovisual, en **«Tagtool»** aquesta integració va més enllà de la pantalla i es converteix en una experiència artística compartida en temps real.
+Des del meu punt de vista, el més interessant dels dos projectes és com la tecnologia permet ampliar les possibilitats expressives dels creadors sense renunciar als procediments artesanals. Fomentant la barreja i experimentació entre el món analògic i digital, un fet que potencia nous llenguatges i una identitat propia.
+
 
 ## **Referències i bibliografia**
 - Manovich, L. (2013). El software toma el mando. Editorial UOC.
