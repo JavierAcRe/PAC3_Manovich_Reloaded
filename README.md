@@ -74,7 +74,7 @@ _Imatge d’un iPad utilitzant Tagtool. Font: OMAi._
 
 ## 1. Introducció
 
-«[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)» és una ferramenta de dibuix i animació en directe desenvolupada per [OMAi,](https://www.omai.at/about) col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal construïda per a una producció teatral, amb una estructura de fusta i alguns controls de videojocs. Posteriorment, es va adaptar a l’iPad el 2012.
+**«[Tagtool](https://www.youtube.com/watch?v=AR3ZFPH2nBo)»** és una ferramenta de dibuix i animació en directe desenvolupada per **[OMAi,](https://www.omai.at/about)** col·lectiu vienés fundat per Josef Dorninger, Markus Dorninger i Matthias Fritz. Va començar com una màquina artesanal construïda per a una producció teatral, amb una estructura de fusta i alguns controls de videojocs. Posteriorment, es va adaptar a l’iPad el 2012.
 
 ![Primers prototips de TagTool](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/65a7fd61f6807add13c6c213_DIY-Tagtool-Hardware-6-1-1030x531.jpg)
 _Imatge dels primers prototips de Tagtool. Font: OMAi._
@@ -104,9 +104,9 @@ En aquest sentit, l’**iPad** actuaria com a metamitjà, de manera semblant a u
 
 També hi identifique la remesclabilitat profunda descrita per Manovich on es combinen procediments del dibuix, l’animació, la composició i la performance. La projecció incorpora, a més, les superfícies arquitectòniques a l’experiència visual. 
 
-En «Allez Hop», em permet preguntar-me com la manipulació de les imatges participa en la interpretació i la música conjuntament. La hibridació es fa significativa quan les decisions visuals, musicals i actorals es condicionen mútuament i transformen el desenvolupament de la obra infantil. 
+En «Allez Hop» em permet preguntar-me com la manipulació de les imatges participa en la interpretació i la música conjuntament. La hibridació es fa significativa quan les decisions visuals, musicals i actorals es condicionen mútuament i transformen el desenvolupament de l'obra infantil. 
 
-Les decisions de l’artista gràfic a través de **Tagtool** converteix la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
+Les decisions de l’artista gràfic a través de **Tagtool** converteixen la imatge en un esdeveniment situat, condicionat pel temps, el so, l’espai i la presència d’altres intèrprets i espectadors.
 
 ![Event per OMAi](https://github.com/JavierAcRe/PAC3_Manovich_Reloaded/blob/main/663a3d7bae84f5e4e331ef49_3N0A8662-p-2000.jpg)
 _Imatge d’un esdeveniment amb Tagtool. Font: OMAi._
